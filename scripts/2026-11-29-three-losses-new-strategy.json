@@ -1,0 +1,23 @@
+{
+  "slug": "three-losses-new-strategy",
+  "voice": "am_michael",
+  "scenes": [
+    {"type": "hook", "accent": "red", "lines": [
+      {"say": "Three losses.", "show": "Three *losses.*"},
+      {"say": "New strategy. Again.", "show": "New strategy. *Again.*"}
+    ]},
+    {"type": "stack", "accent": "amber", "lines": [
+      {"say": "You never gave the plan a fair run.", "show": "You never gave the plan a *fair run.*"}
+    ]},
+    {"type": "list", "accent": "blue", "lines": [
+      {"say": "Before you switch:", "show": "Before you *switch:*"},
+      {"say": "Did you follow your rules?", "show": "Did you follow *your rules?*"},
+      {"say": "Was the setup clean?", "show": "Was the setup *clean?*"}
+    ]},
+    {"type": "phone", "accent": "green", "screen": "screen5.jpg", "lines": [
+      {"say": "Shugo grades every trade against your rules.", "show": "Every trade graded on *your rules.*"},
+      {"say": "Strategies this year: how many?", "show": "Strategies this year: *how many?*"}
+    ]}
+  ],
+  "outro": {"tagline": "Judge the process first.", "say": "Shugo. Judge the process first."}
+}
