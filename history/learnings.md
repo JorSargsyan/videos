@@ -14,7 +14,7 @@ Per channel, this week (sent 11-29 on, 1 video) vs last week (11-22 to 11-28, 14
 - Instagram 21 / 0 / 1 vs 552 / 16 / 14. Three posts got 94 to 119, the other 12 got 7 to 57.
 - YouTube 0 / 0 / 1 vs 84 / 0 / 10. Five of 11 Shorts have 0 to 3 views. Four more never posted (daily limit).
 - Average watch time: 1.8 s TikTok, 2.8 s Instagram, on 17 to 20 s videos. Viewers leave in the hook. Comments: 0 of 41 posts.
-- Post date still explains the most: TikTok gave 171 to 487 to each video of 11-22 to 11-24 and 73 to 105 to each one after.
+- Post date explains the most: TikTok gave 171 to 487 to each video of 11-22 to 11-24, 73 to 105 after.
 Best hooks (views, all channels):
 1. "You log every trade. And you never read it back." 494 (TikTok 487, no YouTube post)
 2. "Bored is not a setup. But you are in a trade anyway." 363 (TikTok 325)
@@ -23,8 +23,7 @@ Worst hooks:
 1. "Same mistake. Different day." 92
 2. "You are looking for a yes. Not the truth." 94
 3. "It made money. Still a bad trade." 99
-Hook length: 9 words or more average 283 views (6 videos), 8 or fewer average 164 (9 videos). Four
-of the six long hooks are from the strong dates; the two long hooks of 11-27 got 140 and 94. Unproven.
+Hook length: 9+ words average 283 views (6 videos), 8 or fewer 164 (9); tangled with date, unproven.
 Topics (views, one video each): unread journal 494, boredom trades 363, tilt 320, overconfidence
 after a win 306, moved stop 290, early entry 287, freezing 181. Under 150: personality, unwritten
 rules, adding to a loser, strategy hopping, FOMO chase, outcome vs process, seeking a yes, repeated
