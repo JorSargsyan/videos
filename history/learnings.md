@@ -8,7 +8,6 @@ post exists after "three-losses-new-strategy". About 14 runs are missing (second
 runs of 11-30 to 12-05, first run of 12-06). No failure was logged; the daily task did not run.
 So there is NO NEW DATA: last week's three instructions were never tested, and nothing new can be
 concluded. The same 41 posts gained only 104 views in the seven days since the last review.
-
 Per channel, this week (sent 11-29 on, 1 video) vs last week (11-22 to 11-28, 14 videos): views / reactions / posts
 - TikTok 91 / 3 / 1 vs 2,425 / 113 / 14. 79% of all views.
 - Instagram 21 / 0 / 1 vs 552 / 16 / 14. Three posts got 94 to 119, the other 12 got 7 to 57.
