@@ -20,10 +20,8 @@ Earlier data, best hooks (views, all channels, as of 12-06):
 1. "You log every trade. And you never read it back." 494 (TikTok 487, no YouTube post)
 2. "Bored is not a setup. But you are in a trade anyway." 363 (TikTok 325)
 3. "You are tilted right now. And you are still clicking." 320 (TikTok 196, Instagram 116)
-Earlier data, worst hooks:
-1. "Same mistake. Different day." 92
-2. "You are looking for a yes. Not the truth." 94
-3. "It made money. Still a bad trade." 99
+Earlier data, worst hooks: 1. "Same mistake. Different day." 92; 2. "You are looking for a yes.
+Not the truth." 94; 3. "It made money. Still a bad trade." 99
 Earlier data, per channel: TikTok had 79% of all views; YouTube Shorts got 0 to 3 views on five of 11
 and four more never posted (daily limit); average watch time under 3 s everywhere; 0 comments.
 Earlier data, topics (one video each): unread journal 494, boredom trades 363, tilt 320,
