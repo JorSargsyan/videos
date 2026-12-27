@@ -1,18 +1,18 @@
 # Learnings (rewritten by the weekly review)
 
-Review of 2026-12-20. Source: Buffer, sent posts 2026-12-06 to 2026-12-20: 0 posts, 0 videos,
+Review of 2026-12-27. Source: Buffer, sent posts 2026-12-13 to 2026-12-27: 0 posts, 0 videos,
 0 views, 0 reactions, 0 comments.
 
-NO VIDEO HAS BEEN PUBLISHED SINCE 2026-11-29 00:26 UTC (21 days, about 42 missing runs). Cause: both
+NO VIDEO HAS BEEN PUBLISHED SINCE 2026-11-29 00:26 UTC (28 days, about 56 missing runs). Cause: both
 daily scheduled tasks are still switched off. The server stopped the evening task on 11-29 and the
 early-morning task on 11-30 because the model needed usage credits on the owner's plan, and it
 turns a task off when that happens. Nothing failed inside the pipeline; no run started.
 THE DATA IS TOO THIN TO CONCLUDE ANYTHING NEW: no video in the 14-day window. The three
-instructions below are still untested. "All videos" below is lifetime views read on 12-20 for the
+instructions below are still untested. "All videos" below is lifetime views read on 12-27 for the
 16 automated videos with Buffer ids (44 sent posts, 11-21 to 11-29): 3548 views, 148 reactions, 0 comments.
-Per channel, this week (12-13 to 12-20) vs last week (12-06 to 12-13): views / reactions / posts
+Per channel, this week (12-20 to 12-27) vs last week (12-13 to 12-20): views / reactions / posts
 - TikTok 0 / 0 / 0 vs 0 / 0 / 0. Instagram 0 / 0 / 0 vs 0 / 0 / 0. YouTube 0 / 0 / 0 vs 0 / 0 / 0.
-- Old posts barely move: the 11-29 video is still at 112 views, unchanged since 12-06.
+- Old posts do not move: every total below is identical to the 12-20 reading.
 All videos, per channel (views / reactions / posts): TikTok 2835 / 131 / 16 (80% of views);
 Instagram 602 / 17 / 16; YouTube 111 / 0 / 12 (four more never posted: daily limit).
 Average watch time: TikTok 1.6 s, Instagram 2.9 s, on videos of about 20 s. 0 comments anywhere.
